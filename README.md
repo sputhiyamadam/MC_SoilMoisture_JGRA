@@ -1,6 +1,6 @@
 # Variability of Soil Moisture in the Maritime Continent (JGR: Atmospheres)
 
-Analysis scripts, notebooks, and figure-generation workflows supporting:
+Analysis scripts, notebooks, and figure generation workflows supporting:
 
 > **Vasu, S. P., Ray, P., Johnson, N. C., Nikolopoulos, E., Lestari, S., Sulaeman, A., & Barrett, B. (2026).** *Variability of Soil Moisture in the Maritime Continent.* Journal of Geophysical Research: Atmospheres.
 

@@ -92,7 +92,9 @@ All datasets used in this study are publicly available from their respective arc
 
 ## Citation & Archiving
 
-Upon publication, a permanent release of this repository will be archived on **Zenodo** with a citable DOI.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25035999.svg)](https://doi.org/10.5281/zenodo.25035999)
+
+> Vasu, S. P. (2026). *sputhiyamadam/MC_SoilMoisture_JGRA: Variability of Soil Moisture in the Maritime Continent (v1.0.0)* [Software]. Zenodo. https://doi.org/10.5281/zenodo.25035999
 
 ## License
 

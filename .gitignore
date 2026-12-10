@@ -1,0 +1,33 @@
+# Local machine-specific data paths (never commit!)
+scripts/local_paths.py
+
+# Local data files (keep large datasets out of Git)
+data/
+*.nc
+*.nc4
+*.hdf
+*.h5
+*.he5
+*.tif
+*.tiff
+*.grib
+*.grib2
+*.mat
+
+# Manuscript working files (optional: remove if you want to version drafts)
+manuscript/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
